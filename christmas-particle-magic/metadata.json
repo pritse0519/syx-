@@ -1,0 +1,7 @@
+{
+  "name": "Christmas Particle Magic",
+  "description": "A festive interactive particle experience using Three.js and Hand Gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
